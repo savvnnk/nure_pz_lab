@@ -1,0 +1,35 @@
+# І рівень
+# Запитуємо ім'я користувача та виводимо привітання
+
+name = input("Введіть ваше ім'я: ")  
+print("Привіт,", name + "!")         
+
+
+# ІІ рівень
+# Створюємо список чисел від 1 до 20 та виводимо їх квадрати
+
+numbers = list(range(-11, 20))  
+
+print("\nЧисла та їх квадрати:")
+for num in numbers:
+    print("Число:", num, "Квадрат:", num ** 2)  
+
+
+# ІІІ рівень
+# Функція, яка повертає тільки парні числа зі списку
+
+def get_even_numbers(num_list):
+    even_numbers = []  
+    
+    for num in num_list:
+        if num % 2 == 0:         
+            even_numbers.append(num) 
+    
+    return even_numbers 
+
+
+# Тестуємо функцію
+even_list = get_even_numbers(numbers)
+
+print("\nПарні числа зі списку:")
+print(even_list)  
